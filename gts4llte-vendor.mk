@@ -813,10 +813,13 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.0-impl-qti \
     com.dsi.ant@1.0-impl \
     gatekeeper.mdfpp \
+    iris.default \
     keystore.mdfpp \
     keystore.msm8998 \
     vendor.qti.hardware.bluetooth_sar@1.1-impl \
     vendor.qti.hardware.btconfigstore@2.0-impl \
+    libIrisService \
+    libIrisTlc \
     libbtnv \
     libkeymaster2_mdfpp \
     libkeymaster_helper_vendor \
