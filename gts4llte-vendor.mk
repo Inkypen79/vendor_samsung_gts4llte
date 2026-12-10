@@ -269,7 +269,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qteeconnector@1.0-impl \
     vendor.qti.hardware.soter@1.0-impl \
     vendor.samsung.hardware.gnss@2.0-impl-sec \
-    vulkan.msm8998 \
     libAlacSwDec \
     libApeSwDec \
     libC2D2 \
@@ -818,6 +817,7 @@ PRODUCT_PACKAGES += \
     keystore.msm8998 \
     vendor.qti.hardware.bluetooth_sar@1.1-impl \
     vendor.qti.hardware.btconfigstore@2.0-impl \
+    vulkan.adreno \
     libIrisService \
     libIrisTlc \
     libbtnv \
@@ -945,7 +945,15 @@ PRODUCT_PACKAGES += \
     xtra-daemon
 
 PRODUCT_PACKAGES += \
+    vendor_lib_eglSubDriverAndroid_so \
     vendor_lib_libEGL_adreno_so \
+    vendor_lib_libGLESv1_CM_adreno_so \
+    vendor_lib_libGLESv2_adreno_so \
     vendor_lib_libq3dtools_adreno_so \
+    vendor_lib_libq3dtools_esx_so \
+    vendor_lib64_eglSubDriverAndroid_so \
     vendor_lib64_libEGL_adreno_so \
-    vendor_lib64_libq3dtools_adreno_so
+    vendor_lib64_libGLESv1_CM_adreno_so \
+    vendor_lib64_libGLESv2_adreno_so \
+    vendor_lib64_libq3dtools_adreno_so \
+    vendor_lib64_libq3dtools_esx_so
