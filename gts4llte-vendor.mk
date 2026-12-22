@@ -54,6 +54,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gts4llte/proprietary/system/etc/audio_effects.conf:$(TARGET_COPY_OUT_SYSTEM)/etc/audio_effects.conf \
     vendor/samsung/gts4llte/proprietary/system/etc/audio_effects_tdm.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/audio_effects_tdm.xml \
     vendor/samsung/gts4llte/proprietary/system/etc/media_profiles.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/media_profiles.xml \
+    vendor/samsung/gts4llte/proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.hotwordenrollment.common.util.xml \
     vendor/samsung/gts4llte/proprietary/vendor/app/mcRegistry/07010000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/07010000000000000000000000000000.tlbin \
     vendor/samsung/gts4llte/proprietary/vendor/etc/Bluetooth_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/Bluetooth_cal.acdb \
     vendor/samsung/gts4llte/proprietary/vendor/etc/Codec_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/Codec_cal.acdb \
@@ -853,6 +854,9 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.scve.panorama@1.0-adapter-helper \
     vendor.qti.hardware.seccam@1.0 \
     TimeService \
+    HotwordEnrollmentOKGoogleEx2TL3210 \
+    HotwordEnrollmentXGoogleEx2TL3210 \
+    com.android.hotwordenrollment.common.util \
     android.hardware.gnss@2.0-service-qti.xml \
     vendor.qti.gnss@3.0-service.xml \
     PktRspTest \
