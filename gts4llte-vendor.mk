@@ -648,6 +648,7 @@ PRODUCT_PACKAGES += \
     Y13UL_libchromatix_s5k3l2xx_zsl_preview \
     Y13UL_libchromatix_s5k3l2xx_zsl_video \
     android.frameworks.displayservice@1.0 \
+    android.hardware.soundtrigger@2.0-core-v29 \
     android.hardware.soundtrigger@2.1-impl \
     audio.primary.sec_msm8998 \
     camera.msm8998 \

@@ -16579,6 +16579,37 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "android.hardware.soundtrigger@2.0-core-v29",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/android.hardware.soundtrigger@2.0-core-v29.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhidltransport",
+                "liblog",
+                "libutils",
+                "libhardware",
+                "android.hardware.soundtrigger@2.0",
+                "android.hardware.audio.common@2.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "android.hardware.soundtrigger@2.1-impl",
     owner: "samsung",
     strip: {
@@ -16590,6 +16621,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/android.hardware.soundtrigger@2.1-impl.so",
             ],
             shared_libs: [
+                "libsoundtrigger_shim",
                 "libhardware",
                 "libhidlbase",
                 "libhidlmemory",
@@ -16598,7 +16630,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "android.hardware.soundtrigger@2.1",
                 "android.hardware.soundtrigger@2.0",
-                "android.hardware.soundtrigger@2.0-core",
+                "android.hardware.soundtrigger@2.0-core-v29",
                 "android.hidl.allocator@1.0",
                 "android.hidl.memory@1.0",
                 "libc++",
